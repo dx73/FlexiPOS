@@ -1,0 +1,1 @@
+@extends('pos.layout.page')
